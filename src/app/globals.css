@@ -1,0 +1,5 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base { body { font-size: 16px; } }
+@layer components { button, a, [role="button"] { min-height: 44px; min-width: 44px; } }
